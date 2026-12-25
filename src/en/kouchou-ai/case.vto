@@ -1,44 +1,26 @@
 ---
 layout: page_en.vto
 title: Kouchou AI use cases
-description: Examples of how Kouchou AI has been used
+description: Examples of how Kouchou AI has been used by local governments, campaigns, companies, civic groups, media and researchers, with sources
 metas:
   lang: en
 ja_url: /kouchou-ai/case.html
-translated: "2026-10-30"
-# 翻訳元: src/kouchou-ai/case.vto（commit e5601b5）。日本語版を更新したら、差分を見てこのページも直し、translated と commit を更新する
-ja_source_commit: e5601b5
+translated: "2026-12-25"
+# 事例の一覧は日英とも src/_data/kouchouCases.yml から表示する。日本語版の前後の文を変えたら、このページの文も直す
 ---
 
-<section class="mx-auto max-w-xl mt-10">
-  <h3 class="text-2xl mt-8">Election coverage</h3>
+<p>
+  Where Kouchou AI has been used, and for what questions, based on public sources. In the figures, "comments" are the answers received and "opinions" are what Kouchou AI extracted from them.
+</p>
+<p class="mt-4 text-sm">
+  Last checked: {{ kouchouCases.checked }}. Being listed does not imply support for any party, candidate or organization.
+</p>
+
+{{ include "kouchou_cases.vto" { lang: "en" } }}
+
+<section>
+  <h2 class="text-2xl font-bold mt-12">Tell us about other cases</h2>
   <p class="mt-4">
-    It was used to analyze and visualize opinions on X about a House of Representatives election, as an effort to make news coverage more transparent.
+    If you know of a case that is missing, or find a mistake, please let us know in a <a class="link" href="https://github.com/digitaldemocracy2030/website/issues" target="_blank" rel="noopener noreferrer">GitHub issue</a> or on <a class="link" href="{{ slack_join_link }}" target="_blank" rel="noopener noreferrer">Slack</a>.
   </p>
-  <h3 class="text-2xl mt-8">Tokyo's long-term strategy, "2050 Tokyo Strategy (draft)"</h3>
-  <p class="mt-4">
-    It was used to gather citizens' voices for drafting the Tokyo Metropolitan Government's long-term strategy, the "2050 Tokyo Strategy (draft)".
-  </p>
-  <h3 class="text-2xl mt-8">Broad listening in Utazu Town</h3>
-  <p class="mt-4">
-    It was used in a pioneering trial to analyze and organize, with AI, a residents' survey (396 free-text answers) for drafting Utazu Town's "Second Comprehensive Plan". Summarizing the opinions, which used to take a lot of time, was done by AI in about ten minutes, making it easier to reflect residents' voices in policy.
-  </p>
-  <div class="mt-4">
-    <a
-      href="https://www.town.utazu.lg.jp/page/4114.html"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn btn-outline h-9"
-      hreflang="ja"
-    >
-      Utazu Town's initiative (Japanese) →
-    </a>
-  </div>
-  <h3 class="text-2xl mt-8">Analyzing Korean political YouTube (Hankook Ilbo)</h3>
-  <p class="mt-4">
-    For a story by the Hankook Ilbo (한국일보), 3,000 live-chat messages from six Korean political YouTube channels were analyzed with Kouchou AI. Every large topic was shared by channels of both camps. The results were featured in two articles on October 22, 2026.
-  </p>
-  <div class="mt-4">
-    <a href="/kouchou-ai/hankookilbo-2026/en/" class="btn btn-outline h-9">See the results →</a>
-  </div>
 </section>

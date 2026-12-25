@@ -1,0 +1,283 @@
+# 広聴AIの活用事例。/kouchou-ai/case（日本語）と /en/kouchou-ai/case（英語）の両方がこのファイルから表示される。
+# 載せる条件: 公開ページで確かめられること。Slack などで聞いただけの話は、公開資料が出てから足す。
+# 広聴AI以外のツール（Talk to the City など）を使った事例は、広聴AIの事例に混ぜず predecessors に置く。
+# 件数は出典にある数字だけを書く。「コメント」は集まった回答、「意見」は広聴AIがそこから抽出した単位。
+checked: "2026-12-25"
+groups:
+  - id: government
+    ja: 自治体
+    en: Local governments
+    cases:
+      - ja:
+          name: 京都府舞鶴市「#みんなでつくる舞鶴2040」
+          when: 2025年10月〜
+          text: 新しい総合計画に向けて「2040年の舞鶴」への意見を募り、広聴AIで整理した結果を特設サイトで公開しています。テーマ①のレポートでは、528件のコメントから抽出した873件の意見を読めます。その後、市民憲章の言葉を集める取り組みのレポートも加わりました。
+        en:
+          name: Maizuru City, Kyoto – "#Building Maizuru 2040 Together"
+          when: October 2025 –
+          text: For its next comprehensive plan, the city asked for opinions on Maizuru in 2040 and publishes the results, organized with Kouchou AI, on a dedicated site. The report on theme 1 lets you read 873 opinions extracted from 528 comments. Reports on collecting words for a citizens' charter were added later.
+        links:
+          - { url: "https://maizuru2040.jp/kouchou-ai-reports/", ja: 公開レポート, en: Public reports }
+          - { url: "https://www.city.maizuru.kyoto.jp/shisei/0000014341.html", ja: 舞鶴市のページ, en: City page }
+      - ja:
+          name: 奈良県奈良市 第5次総合計画 後期推進方針
+          when: 2026年
+          text: 2031年のまちについてのアンケートを2回行い、寄せられたアイデア（1回目652件、2回目1,361件）を広聴AIで分析しました。それぞれ6つの共通テーマに整理し、結果の概要を公開しています。2回目の意見への対応は、総合計画審議会で審議されました。
+        en:
+          name: Nara City – second-half policy of the 5th Comprehensive Plan
+          when: "2026"
+          text: The city ran two surveys about Nara in 2031 and analyzed the ideas received (652 in the first, 1,361 in the second) with Kouchou AI. It organized each set into six common themes and published summaries. Its planning council deliberated on how to respond to the second set.
+        links:
+          - { url: "https://www.city.nara.lg.jp/uploaded/attachment/208222.pdf", ja: 1回目の結果（PDF）, en: First results (PDF) }
+          - { url: "https://www.city.nara.lg.jp/uploaded/attachment/212492.pdf", ja: 2回目の結果（PDF）, en: Second results (PDF) }
+          - { url: "https://www.city.nara.lg.jp/uploaded/attachment/212398.pdf", ja: 審議会の会議録（PDF）, en: Council minutes (PDF) }
+      - ja:
+          name: 広島県「デジタル化で描く未来の広島は？」
+          when: 2025年8月〜
+          text: Web・X・電話・郵送などで集めた2,953件の自由記述を分析し、結果を公開しました。県の広島AIラボは年次報告書で、作業時間の削減やプロンプト調整の効果とともに、AIの処理で元の意見の形が変わりうることなどの留意点も報告しています。
+        en:
+          name: Hiroshima Prefecture – "What future will digitalization bring to Hiroshima?"
+          when: August 2025 –
+          text: The prefecture analyzed 2,953 free-text answers collected via the web, X, phone, mail and email, and published the results. In its annual report, the prefecture's Hiroshima AI Lab describes the time saved and the effect of tuning prompts, as well as cautions, such as that AI processing can alter the original form of an opinion.
+        links:
+          - { url: "https://www.pref.hiroshima.lg.jp/site/hiroshima-dx-torikumi/hiroshimanomirai.html", ja: 広島県のページ, en: Prefecture page }
+          - { url: "https://www.pref.hiroshima.lg.jp/uploaded/attachment/658524.pdf", ja: AIラボ年次報告書（PDF）, en: AI Lab annual report (PDF) }
+      - ja:
+          name: 東京都渋谷区 区民意識調査
+          when: 2025年7月公表
+          text: 令和6年度区民意識調査の自由記述6,037件を分析するトライアルを行いました。全体の要約、話題ごとの分類、世代別・地域別の傾向分析などを試しています。
+        en:
+          name: Shibuya City, Tokyo – residents' survey
+          when: Published July 2025
+          text: The city ran a trial analyzing 6,037 free-text answers from its fiscal 2024 residents' survey. It tried overall summaries, grouping by topic, and trends by generation and area.
+        links:
+          - { url: "https://prtimes.jp/main/html/rd/p/000000041.000123554.html", ja: 渋谷区のプレスリリース, en: Press release }
+      - ja:
+          name: 岩手県 ワークショップと子どもの意見
+          when: 2025年6月公表
+          text: 「幸福について考えるワークショップ」のコメントと、小学生から高校生までの意見を対象に検証しました。結果の例として、小学生の「授業のこと」についての177件を可視化した図を公開しています。
+        en:
+          name: Iwate Prefecture – workshops and children's opinions
+          when: Published June 2025
+          text: The prefecture tested Kouchou AI on comments from workshops on well-being and on opinions from elementary to high school students. As an example, it published a map of 177 comments from elementary school children about their classes.
+        links:
+          - { url: "https://www.pref.iwate.jp/kensei/kouchoukouhou/1086730.html", ja: 岩手県のページ, en: Prefecture page }
+      - ja:
+          name: 香川県宇多津町 総合計画アンケート
+          when: 2025年4月公表
+          text: 「第2次宇多津町総合計画」の町民アンケートの自由記述396件を分析するトライアルを行いました。616件の意見を抽出して18グループに整理し、時間のかかっていたとりまとめをAIが10分程度で処理したと報告しています。
+        en:
+          name: Utazu Town, Kagawa – comprehensive plan survey
+          when: Published April 2025
+          text: The town ran a trial on 396 free-text answers from the residents' survey for its Second Comprehensive Plan. It extracted 616 opinions into 18 groups, and reports that AI finished in about ten minutes a summarizing task that used to take a lot of time.
+        links:
+          - { url: "https://www.town.utazu.lg.jp/page/4114.html", ja: 宇多津町のページ, en: Town page }
+      - ja:
+          name: 北海道北見市 高校の授業での意見収集
+          when: 2026年9月
+          text: 北見北斗高校の2年生6クラスの授業で、「若者に選ばれるための地域づくり」への意見を集めました。事前アンケートをAIで分類してテーマを選び、対話型AIと話しながら意見を入力しています。結果は市民会議の参考資料になりました。市の資料にツール名はありませんが、事前アンケートの分類に広聴AI、授業での対話にいどばたを使っています。
+        en:
+          name: Kitami City, Hokkaido – gathering opinions in high school classes
+          when: September 2026
+          text: Six second-year classes at Kitami Hokuto High School gave opinions on making the area a place young people choose. AI grouped a preliminary survey to pick themes, and students then entered opinions while talking with an AI. The results became reference material for a citizens' council. The city's documents do not name the tools; Kouchou AI was used to group the survey and Idobata for the dialogue.
+        links:
+          - { url: "https://www.city.kitami.lg.jp/common/img/content/content_20261022_102414.pdf", ja: 取り組みの概要（PDF）, en: Overview (PDF) }
+          - { url: "https://www.city.kitami.lg.jp/common/img/content/content_20261022_095834.pdf", ja: 意見聴取の結果（PDF）, en: Results (PDF) }
+      - ja:
+          name: 東京都品川区 防災区民憲章
+          when: 2025年度〜
+          text: 参加型プラットフォーム Decidim に、オンラインの意見と、訓練会場でのアンケートや対面ワークショップの意見をまとめて載せ、広聴AIで分析しました。憲章の草案に入れるキーワードの抽出や、行動指針の策定の参考にしています。支援した Code for Japan の報告によります。
+        en:
+          name: Shinagawa City, Tokyo – residents' disaster-prevention charter
+          when: Fiscal 2025 –
+          text: Opinions given online, in surveys at drills and in face-to-face workshops were gathered on the participation platform Decidim and analyzed with Kouchou AI. This helped to pick keywords for the draft charter and informed its action guidelines, according to Code for Japan, which supported the project.
+        links:
+          - { url: "https://github.com/digitaldemocracy2030/broad-listening-book/blob/main/10_02_Code%20for%20Japan.md", ja: Code for Japan の報告, en: Report by Code for Japan }
+          - { url: "https://shinagawa.makeour.city/", ja: しなトーク, en: Participation site }
+      - ja:
+          name: 兵庫県加古川市 市民意識調査・スマートシティ構想
+          when: 書籍で紹介
+          text: 市が公開している市民意識調査の自由記述と、Decidim に寄せられたスマートシティ構想への意見を広聴AIで分析しました。テーマごとに扱っていた意見をまとめて見直し、新しいアイデアの組み合わせを探っています。支援した Code for Japan の報告によります。
+        en:
+          name: Kakogawa City, Hyogo – residents' survey and smart city plan
+          when: Described in the book
+          text: Kouchou AI was used on free-text answers that the city had published from its residents' survey, and on opinions about its smart city plan posted on Decidim. Opinions once handled theme by theme were looked at together to find new combinations of ideas, according to Code for Japan, which supported the project.
+        links:
+          - { url: "https://github.com/digitaldemocracy2030/broad-listening-book/blob/main/10_02_Code%20for%20Japan.md", ja: Code for Japan の報告, en: Report by Code for Japan }
+  - id: politics
+    ja: 選挙・政治活動
+    en: Elections and politics
+    cases:
+      - ja:
+          name: 奈良市長選挙「#全員市長」（仲川げん氏）
+          when: 2025年7月
+          text: 選挙期間中にSNSとフォームで政策への意見を募り、広聴AIで可視化したレポートを公開しました。7月13日のレポートには1,262件の意見があります。
+        en:
+          name: Nara mayoral election – "#EveryoneIsMayor" (Gen Nakagawa)
+          when: July 2025
+          text: The candidate asked for policy ideas on social media and through a form during the campaign, and published a report visualizing them with Kouchou AI. The July 13 report contains 1,262 opinions.
+        links:
+          - { url: "https://everyonemayor.github.io/kouchou-ai/2025-7-13/", ja: 公開レポート, en: Public report }
+          - { url: "https://note.com/gen_supporter/n/nbefe0a67e567", ja: 本人の記事, en: Candidate's article }
+      - ja:
+          name: 熊本県八代市（小野泰輔氏・Democracy-X）
+          when: 2025年9月公開
+          text: 八代市政に求めることを集め、358件のコメントから抽出した839件の意見をレポートとして公開しました。
+        en:
+          name: Yatsushiro, Kumamoto (Taisuke Ono and Democracy-X)
+          when: Published September 2025
+          text: They collected what people want from the city government and published a report with 839 opinions extracted from 358 comments.
+        links:
+          - { url: "https://democracy-x.org/news/yatsushiro-kouchouai-202508/", ja: Democracy-X の記事, en: Article by Democracy-X }
+      - ja:
+          name: 東京都議会議員選挙（いでい良輔氏）
+          when: 2025年4月〜6月
+          text: 中野駅前の再開発への意見2,417件などを可視化し、選挙期間中の公約づくりに使いました。書籍の取材では、結果を見て再開発についての考えが変わったと話しています。
+        en:
+          name: Tokyo Metropolitan Assembly election (Ryosuke Idei)
+          when: April – June 2025
+          text: The candidate visualized 2,417 opinions on the redevelopment around Nakano Station, among others, and used them to write pledges during the campaign. In an interview for the book, Idei said the results changed their view of the redevelopment.
+        links:
+          - { url: "https://ideiryosuke-nakano.com/activities/3707/", ja: 再開発アンケートの結果, en: Survey results }
+          - { url: "https://github.com/digitaldemocracy2030/broad-listening-book/blob/main/07_02_%E3%81%84%E3%81%A7%E3%81%84%E8%89%AF%E8%BC%94%E6%B0%8F%E3%81%AE%E3%82%B1%E3%83%BC%E3%82%B9.md", ja: 書籍の取材記事, en: Interview in the book }
+      - ja:
+          name: チームみらい 参議院議員選挙のマニフェスト
+          when: 2025年5月〜7月
+          text: マニフェストへの提案の全体像をつかむために使いました。各分野に散らばっていた声を見て、「福祉」の章を新しく立てる判断につながりました。
+        en:
+          name: Team Mirai – manifesto for the House of Councillors election
+          when: May – July 2025
+          text: The party used Kouchou AI to grasp the overall picture of proposals for its manifesto. Seeing voices scattered across sections led to the decision to create a new "welfare" section.
+        links:
+          - { url: "https://note.com/nishiohirokazu/n/nb35e8d526fd4", ja: 取り組みの振り返り, en: Retrospective }
+  - id: business
+    ja: 企業
+    en: Companies
+    cases:
+      - ja:
+          name: アルティウスリンク コンタクトセンターの顧客の声
+          when: 2025年〜
+          text: 通話を文字にして顧客の声にあたる部分を取り出し、2週間に1回、約2,000件を広聴AIで分析しています。現場を知る担当者が自分でレポートを操作することに価値がある、と取材で話しています。手法は人工知能学会全国大会でも発表されました。
+        en:
+          name: Altius Link – customer voices at contact centers
+          when: 2025 –
+          text: The company transcribes calls, picks out the parts that express customers' voices, and analyzes about 2,000 of them with Kouchou AI every two weeks. In an interview, staff said the value lies in people who know the work exploring the report themselves. The method was also presented at the annual conference of the Japanese Society for Artificial Intelligence.
+        links:
+          - { url: "https://note.com/dd2030/n/n6db28a76ca95", ja: 取材記事, en: Interview }
+          - { url: "https://www.jstage.jst.go.jp/article/pjsai/JSAI2026/0/JSAI2026_1YinB01/_article/-char/ja", ja: 学会発表, en: Conference paper }
+      - ja:
+          name: サイボウズ「白黒つけない会議」
+          when: 2026年〜
+          text: 簡単に白黒つけられない話題を議論するYouTube番組で、動画に届いたコメントを広聴AIでまとめ、番組のサイトで公開しています。
+        en:
+          name: Cybozu – "Shirokuro Tsukenai Kaigi"
+          when: 2026 –
+          text: This YouTube show discusses topics that are not black and white. Comments on the videos are organized with Kouchou AI and published on the show's site.
+        links:
+          - { url: "https://cybozu.co.jp/not-shirokuro/", ja: 番組のサイト, en: Show site }
+  - id: civic
+    ja: 市民活動・報道・研究
+    en: Civic groups, media and research
+    cases:
+      - ja:
+          name: 韓国の政治YouTubeの分析（韓国日報）
+          when: 2026年10月
+          text: 韓国日報（한국일보）の取材で、韓国の政治YouTube 6チャンネルのライブチャット3,000件を広聴AIで分析しました。大きな話題はどれも両方の陣営のチャンネルに共通していました。結果は2026年10月22日の記事2本で紹介されました。
+        en:
+          name: Analyzing Korean political YouTube (Hankook Ilbo)
+          when: October 2026
+          text: For a story by the Hankook Ilbo (한국일보), 3,000 live-chat messages from six Korean political YouTube channels were analyzed with Kouchou AI. Every large topic was shared by channels of both camps. The results were featured in two articles on October 22, 2026.
+        links:
+          - { url: "/kouchou-ai/hankookilbo-2026/", en_url: "/kouchou-ai/hankookilbo-2026/en/", ja: 分析結果, en: Results }
+      - ja:
+          name: いのち会議「いのちの声」
+          when: 2025年12月〜
+          text: 「どんな社会を望みますか」などの問いに寄せられた声を、広聴AIでグループにまとめて公開しています。参加型プラットフォーム Decidim と組み合わせ、グループから元の声をたどれます。
+        en:
+          name: Inochi Forum – "Voices of Life"
+          when: December 2025 –
+          text: Answers to questions such as "What kind of society do you wish for?" are grouped with Kouchou AI and published. Combined with the participation platform Decidim, the page lets readers go from a group to the original voices.
+        links:
+          - { url: "https://inochi-forum.makeour.city/assemblies/inochi-voice-ai-analysis", ja: いのちの声, en: Voices of Life }
+      - ja:
+          name: みらい子育て全国ネットワーク 性的な広告の実態調査
+          when: 2025年5月公表
+          text: 1,970件の回答が集まった調査で、今後の対策や、広告事業者・行政へのメッセージの自由記述を分析し、報告書にまとめました。
+        en:
+          name: miraco (parents' network) – survey on sexual advertising
+          when: Published May 2025
+          text: In a survey with 1,970 responses, the group analyzed free-text answers on countermeasures and messages to advertisers and government, and included them in its report.
+        links:
+          - { url: "https://note.com/miraco_net/n/n57d197311bfb", ja: 調査報告, en: Survey report }
+      - ja:
+          name: みらい子育て全国ネットワーク 子育ての実情アンケート
+          when: 2025年6月公表
+          text: 東京都議会議員選挙に向けて子育て政策への声を集め、330件のコメントから抽出した941件の意見をレポートとして公開しました。都議会の主な政党・会派に届ける予定だと案内しています。
+        en:
+          name: miraco (parents' network) – survey on raising children in Tokyo
+          when: Published June 2025
+          text: Ahead of the Tokyo Metropolitan Assembly election, the group collected voices on childcare policy and published a report with 941 opinions extracted from 330 comments. It announced plans to deliver them to the main parties and groups in the assembly.
+        links:
+          - { url: "https://miraco-net.com/project/83574/", ja: アンケート結果, en: Survey results }
+      - ja:
+          name: 模擬国民投票の自由記述
+          when: 2025年8月公表
+          text: INIT国民発議プロジェクトが2024年に行った模擬国民投票について、賛否の理由を書いた自由記述を、賛同者が6つのテーマごとに分析しました。動かす時に困った点も記事にまとめています。
+        en:
+          name: Free-text answers from a mock referendum
+          when: Published August 2025
+          text: A supporter of the INIT citizens' initiative project analyzed the reasons people gave for their votes in its 2024 mock referendum, for each of six themes. The article also covers problems met in running the tool.
+        links:
+          - { url: "https://note.com/yu_neko/n/nf335f6a4a0e7", ja: 分析の記事, en: Article }
+      - ja:
+          name: 東京大学先端科学技術研究センター オープンキャンパスでの対話AI
+          when: 2026年3月論文公開
+          text: 来場者が所長のAIクローンと交わした対話を広聴AIで分析し、来場者の関心を研究者に返す取り組みです。日本バーチャルリアリティ学会論文誌に掲載されました。
+        en:
+          name: RCAST, The University of Tokyo – conversational AI at an open campus
+          when: Paper published March 2026
+          text: Visitors' conversations with an AI clone of the center's director were analyzed with Kouchou AI to feed visitors' interests back to researchers. The paper appeared in the Transactions of the Virtual Reality Society of Japan.
+        links:
+          - { url: "https://doi.org/10.18974/tvrsj.31.1_73", ja: 論文, en: Paper }
+  - id: derived
+    ja: 広聴AIをもとにしたツール
+    en: Tools built on Kouchou AI
+    cases:
+      - ja:
+          name: Maniken「聴くAI」（福岡県田川市・茨城県日立市議会）
+          when: 2026年10月〜
+          text: 広聴AIをもとに、AIとの対話による意見の深掘りや、検討状況を住民に返す機能を加えたツールです。田川市で2026年10月に実証が始まり、日立市議会でも2027年1月から始まる予定です。
+        en:
+          name: Maniken "Kiku AI" (Tagawa City, Fukuoka and Hitachi City Council, Ibaraki)
+          when: October 2026 –
+          text: Built on Kouchou AI, this tool adds AI dialogue that explores the background of opinions and a way to report progress back to residents. A pilot began in Tagawa in October 2026, and one at the Hitachi City Council is planned from January 2027.
+        links:
+          - { url: "https://maniken.jp/blog/3876/", ja: 田川市での実証, en: Tagawa pilot }
+          - { url: "https://maniken.jp/blog/4024/", ja: 日立市議会との連携, en: Hitachi City Council }
+  - id: predecessors
+    ja: 広聴AIが生まれる前の事例
+    en: Before Kouchou AI
+    note_ja: 広聴AIの公開（2025年3月）より前に、その前身となった Talk to the City などを使って行われた事例です。ここでの経験が広聴AIの開発につながりました。
+    note_en: These projects took place before Kouchou AI was released in March 2025, using tools such as Talk to the City, which it grew out of. The experience led to the development of Kouchou AI.
+    cases:
+      - ja:
+          name: 東京都の長期戦略「2050東京戦略（案）」
+          when: 2024年11月〜2025年1月
+          text: 都民などから募った意見をAIで分析・可視化し、結果を公開しました。
+        en:
+          name: Tokyo's long-term strategy, "2050 Tokyo Strategy (draft)"
+          when: November 2024 – January 2025
+          text: Opinions invited from the public were analyzed and visualized with AI, and the results were published.
+        links:
+          - { url: "https://www.seisakukikaku.metro.tokyo.lg.jp/basic-plan/choki-plan/ikenbosyu", ja: 東京都のページ, en: Tokyo's page }
+          - { url: "https://broadlistening.seisakukikaku.metro.tokyo.lg.jp/20250131/index.html", ja: 可視化の結果, en: Visualization }
+      - ja:
+          name: 日本テレビの衆議院選挙報道
+          when: 2024年10月
+          text: 衆議院選挙についてのX上の意見を分析・可視化し、選挙報道に使いました。
+        en:
+          name: Nippon TV's coverage of the House of Representatives election
+          when: October 2024
+          text: Opinions on X about the election were analyzed and visualized for news coverage.
+        links:
+          - { url: "https://news.ntv.co.jp/static/shugiinsenkyo2024/whole-1022/index.html", ja: 可視化の結果, en: Visualization }
