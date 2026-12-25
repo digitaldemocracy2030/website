@@ -6,8 +6,8 @@ metas:
   lang: en
 ja_url: /idobata/
 translated: "2026-12-25"
-# 翻訳元: src/idobata/index.vto（commit 7e9fdf4）。日本語版を更新したら、差分を見てこのページも直し、translated と commit を更新する
-ja_source_commit: 7e9fdf4
+# 翻訳元: src/idobata/index.vto（commit 29501ad）。日本語版を更新したら、差分を見てこのページも直し、translated と commit を更新する
+ja_source_commit: 29501ad
 ---
 
 <section class="">
@@ -50,7 +50,7 @@ ja_source_commit: 7e9fdf4
         <tbody>
           <tr>
             <td>See what it is like</td>
-            <td><a class="link" href="./case.html">Use cases</a></td>
+            <td><a class="link" href="./case.html">Use cases</a>, <a class="link" href="https://cybozushiki.cybozu.co.jp/articles/m006299.html" target="_blank" rel="noopener" hreflang="ja">an article on Cybozu's in-house workshop (Japanese)</a></td>
           </tr>
           <tr>
             <td>Collect opinions on a topic</td>
@@ -63,6 +63,14 @@ ja_source_commit: 7e9fdf4
           <tr>
             <td>Hold a session, or consider adopting it</td>
             <td><a class="link" href="https://github.com/digitaldemocracy2030/idobata/blob/main/docs/hosting-a-session.md" target="_blank" rel="noopener" hreflang="ja">Holding a session with Idobata Vision: a guide for organizers (Japanese)</a></td>
+          </tr>
+          <tr>
+            <td>I was asked to write an opinion</td>
+            <td><a class="link" href="https://github.com/digitaldemocracy2030/idobata/blob/main/docs/hosting-a-session.md#参加者に伝えること" target="_blank" rel="noopener" hreflang="ja">What organizers tell participants: what is made public and what the organizers can see (Japanese)</a></td>
+          </tr>
+          <tr>
+            <td>Analyze opinions already collected</td>
+            <td><a class="link" href="/en/kouchou-ai/">Kouchou AI</a></td>
           </tr>
           <tr>
             <td>Run my own server</td>
@@ -80,18 +88,17 @@ ja_source_commit: 7e9fdf4
     <h3 class="text-2xl mt-10">The applications and their current status</h3>
     <p class="mt-4">Status as of December 25, 2026.</p>
     <h4 class="text-xl mt-6">Idobata Vision</h4>
-    <p class="max-w-xl mt-2">An application in which participants share opinions on a topic by talking with an AI, and the issues are then organized from the opinions collected.</p>
-    <p class="max-w-xl mt-2">Status: the stable version, <a class="link" href="https://github.com/digitaldemocracy2030/idobata/releases" target="_blank" rel="noopener" hreflang="ja">v1.0</a>, is available. Large incompatible changes are planned in the development version (main) for the next release, so please use v1.0 for actual operation.</p>
+    <p class="max-w-xl mt-2">An application in which participants share opinions on a topic by talking with an AI, and the issues are then organized from the opinions collected. It suits both sessions where everyone takes part at once, such as workshops, training and classes, and longer periods of collecting opinions from residents or members.</p>
+    <p class="max-w-xl mt-2">Status: the stable version, <a class="link" href="https://github.com/digitaldemocracy2030/idobata/releases" target="_blank" rel="noopener" hreflang="ja">v1.0</a>, is available. Large incompatible changes are under way in the development version (main) for the next release, so please use v1.0 for actual operation.</p>
     <h4 class="text-xl mt-6">idobata-bot</h4>
-    <p class="max-w-xl mt-2">An application for reading a published document while talking with an AI and posting opinions on it. If a similar opinion already exists, the AI shows it during the conversation, so that you can endorse it or add questions and comments.</p>
+    <p class="max-w-xl mt-2">An application for reading a published document while talking with an AI and posting opinions on it. If a similar opinion already exists, the AI shows it during the conversation, so that you can endorse it or add questions and comments. The AI does not merge opinions after they are posted, so that minority opinions are not lost.</p>
     <p class="max-w-xl mt-2">Status: a proof of concept developed by community member kuboon, being refined for practical use. For collecting opinions on documents, we plan to focus our efforts on idobata-bot from here on.</p>
+    <p class="max-w-xl mt-2">You can try it on the public site without setting up a server. You can read documents and talk with the AI without logging in; registering a document or posting an opinion requires login. A document appears in the public list as soon as it is registered, so please do not register anything that must not be made public.</p>
     <p class="max-w-xl mt-6 text-sm"><a class="link" href="https://github.com/digitaldemocracy2030/idobata-policy" target="_blank" rel="noopener" hreflang="ja">Idobata Policy</a>, an earlier application that turns suggested improvements to a document into GitHub pull requests, is also included in v1.0.</p>
   </section>
   <section>
-    <h3 class="text-2xl mt-10">Next steps</h3>
-    <p class="mt-4">
-      We intend to make tools that support discussion and consensus-building widely available to local governments and political parties, with each local government or party that wants to run a pilot deciding how to adopt and operate them.
-    </p>
+    <h3 class="text-2xl mt-10">Who can use it</h3>
+    <p class="max-w-xl mt-4">Idobata Vision is open-source software (GPL-3.0). Local governments, political parties, companies, schools, community groups and others can run it on their own servers and adapt it.</p>
   </section>
   <div class="flex gap-4 mt-20">
     <a
