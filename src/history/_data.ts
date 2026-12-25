@@ -43,7 +43,18 @@ function buildWeeks() {
   }
   return weeks.sort((a, b) => b.week - a.week);
 }
-export const weeks = buildWeeks();
+const weeks = buildWeeks();
+
+type MonthEntry = { label: string; weeks: WeekEntry[] };
+
+// 週の最終日が属する月でまとめる（weeks と同じく新しい順）
+export const months = weeks.reduce((months, week) => {
+  const label = `${week.date.getFullYear()}年${week.date.getMonth() + 1}月`;
+  const last = months.at(-1);
+  if (last?.label === label) last.weeks.push(week);
+  else months.push({ label, weeks: [week] });
+  return months;
+}, [] as MonthEntry[]);
 
 // "week1_20250319" -> { number: 1, date: Date }
 function parseWeek(week: string) {

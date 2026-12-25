@@ -1,0 +1,27 @@
+{{# 節目の年表。events に src/_data/history.yml の events（新しい順）、lang に "ja" か "en" を渡す #}}
+{{ set isEn = lang === "en" }}
+{{ set years = [...new Set(events.map((event) => event.date.slice(0, 4)))] }}
+{{ for year of years }}
+  <section aria-labelledby="y{{ year }}">
+    <h2 id="y{{ year }}" class="text-2xl font-bold mt-12 scroll-mt-20">{{ isEn ? year : `${year}年` }}</h2>
+    {{ for event of events.filter((event) => event.date.startsWith(year)) }}
+      {{ set [y, m, d] = event.date.split("-").map(Number) }}
+      {{ set monthEn = new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString("en-US", { month: "long", timeZone: "UTC" }) }}
+      <article class="mt-6 border-t border-base-300 pt-4">
+        <p class="text-sm opacity-70 m-0"><time datetime="{{ event.date }}">{{ isEn ? `${monthEn}${d ? ` ${d}` : ""}` : `${m}月${d ? `${d}日` : ""}` }}</time></p>
+        <h3 class="text-xl mt-1">{{ event[lang].name }}</h3>
+        <p class="mt-2">{{ event[lang].text }}</p>
+        <p class="mt-2 flex flex-wrap gap-x-6 gap-y-1">
+          {{ for link of event.links }}
+            {{ set href = isEn && link.en_url ? link.en_url : link.url }}
+            {{ if href.startsWith("/") }}
+              <a class="link" href="{{ href }}">{{ link[lang] }}</a>
+            {{ else }}
+              <a class="link" href="{{ href }}" target="_blank" rel="noopener noreferrer">{{ link[lang] }}</a>
+            {{ /if }}
+          {{ /for }}
+        </p>
+      </article>
+    {{ /for }}
+  </section>
+{{ /for }}
