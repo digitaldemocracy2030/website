@@ -1,86 +1,22 @@
 ---
 layout: page.vto
 title: いどばたの活用事例
-description: いどばたの活用事例紹介
+description: 行政・議員と住民の対話・選挙・企業での、いどばたの活用事例を出典つきで紹介します
 ---
 <p class="text-sm mb-4"><a class="link" href="/en/idobata/case.html" hreflang="en" lang="en">English</a></p>
 
+<p>
+  いどばたがどこで、どのように使われたかを、公開されている資料をもとに紹介します。いどばたには、AIとの対話で意見を集めて論点を整理する「いどばたビジョン」と、政策の文書への修正提案を集める「いどばた政策」があります。
+</p>
+<p class="mt-4 text-sm">
+  最終確認日: {{ idobataCases.checked }}。掲載は、特定の政党・候補者・団体への支持を示すものではありません。
+</p>
 
-<section class="mx-auto max-w-xl mt-10">
-  <h3 class="text-2xl mt-8">いどばたビジョン</h3>
+{{ include "cases.vto" { lang: "ja", cases: idobataCases } }}
 
-  <h4 class="text-xl mt-6">チームみらい「みらいいどばた会議」</h4>
+<section>
+  <h2 class="text-2xl font-bold mt-12">事例を教えてください</h2>
   <p class="mt-4">
-    チームみらいが運営した「みらいいどばた会議」では、いどばたビジョンを活用して市民の意見収集とAIによる論点整理を行いました。
+    ここにない事例や、内容の誤りに気づいたら、<a class="link" href="https://github.com/digitaldemocracy2030/website/issues" target="_blank" rel="noopener noreferrer">GitHub の Issue</a> か <a class="link" href="{{ slack_join_link }}" target="_blank" rel="noopener noreferrer">Slack</a> でお知らせください。
   </p>
-  <p class="mt-2 text-sm opacity-70">2026年12月25日の時点で、サイトは閲覧できなくなっています。</p>
-
-  <h5 class="text-lg mt-6">ユーザーの反響</h5>
-  <div class="mt-4 space-y-4">
-    <div class="border rounded p-4">
-      <a
-        href="https://x.com/kazuneiwasa/status/1924801224198783367"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-blue-600 hover:underline"
-      >
-        @kazuneiwasa:
-        「みらいいどばた会議」システムとチャットで対話すると、参加者のコメントを集約して93の課題、96の解決策がリストアップされている…
-      </a>
-    </div>
-    <div class="border rounded p-4">
-      <a
-        href="https://x.com/kazuneiwasa/status/1924802106164429304"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-blue-600 hover:underline"
-      >
-        @kazuneiwasa:
-        早速AIが論点を整理して、6つの重要論点・まとめが一瞬で生成されてる…
-      </a>
-    </div>
-    <div class="border rounded p-4">
-      <a
-        href="https://x.com/nishio/status/1923636525365068238"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-blue-600 hover:underline"
-      >
-        @nishio:
-        みらいいどばた会議のAIモデレータは優秀だな、みんなでわいわいやったのを聞いてこのまとめが出てくるの優秀すぎる。
-      </a>
-    </div>
-  </div>
-
-  <h3 class="text-2xl mt-8">いどばた政策</h3>
-
-  <h4 class="text-xl mt-6">チームみらい マニフェスト</h4>
-  <p class="mt-4">
-    チームみらいは、2025年の参議院議員選挙に向けたマニフェストの策定と改善に、いどばた政策を活用しました。市民からの意見を反映しながら政策を作りました。
-  </p>
-  <div class="mt-4">
-    <a
-      href="https://github.com/team-mirai/policy"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn btn-outline h-9"
-    >
-      当時のマニフェストを見る →
-    </a>
-  </div>
-
-  <h4 class="text-xl mt-8">チームみらいによる政策提案のブラッシュアップ</h4>
-  <p class="mt-4">
-    マニフェストに対する変更提案を広く募集するために、いどばた政策が使われました。
-  </p>
-  <div class="mt-4">
-    <a
-      href="https://github.com/team-mirai/policy/pulls?q=is%3Apr"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn btn-outline h-9"
-    >
-      寄せられた変更提案を見る →
-    </a>
-  </div>
 </section>

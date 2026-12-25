@@ -1,92 +1,26 @@
 ---
 layout: page_en.vto
 title: Idobata use cases
-description: Examples of how Idobata has been used
+description: Examples of how Idobata has been used in government, dialogue with residents, elections and companies, with sources
 metas:
   lang: en
 ja_url: /idobata/case.html
 translated: "2026-12-25"
-# 翻訳元: src/idobata/case.vto（commit 3a244ea）。日本語版を更新したら、差分を見てこのページも直し、translated と commit を更新する
-ja_source_commit: 3a244ea
+# 事例の一覧は日英とも src/_data/idobataCases.yml から表示する。日本語版の前後の文を変えたら、このページの文も直す
 ---
 
-<section class="mx-auto max-w-xl mt-10">
-  <h3 class="text-2xl mt-8">Idobata Vision</h3>
+<p>
+  Where and how Idobata has been used, based on public sources. Idobata has two modules: Idobata Vision, which collects opinions in dialogue with an AI and organizes the issues, and Idobata Policy, which collects proposed changes to policy documents.
+</p>
+<p class="mt-4 text-sm">
+  Last checked: {{ idobataCases.checked }}. Being listed does not imply support for any party, candidate or organization.
+</p>
 
-  <h4 class="text-xl mt-6">Team Mirai's "Mirai Idobata Kaigi"</h4>
+{{ include "cases.vto" { lang: "en", cases: idobataCases } }}
+
+<section>
+  <h2 class="text-2xl font-bold mt-12">Tell us about other cases</h2>
   <p class="mt-4">
-    "Mirai Idobata Kaigi", run by Team Mirai, used Idobata Vision to collect citizens' opinions and organize the issues with AI.
+    If you know of a case that is missing, or find a mistake, please let us know in a <a class="link" href="https://github.com/digitaldemocracy2030/website/issues" target="_blank" rel="noopener noreferrer">GitHub issue</a> or on <a class="link" href="{{ slack_join_link }}" target="_blank" rel="noopener noreferrer">Slack</a>.
   </p>
-  <p class="mt-2 text-sm opacity-70">As of December 25, 2026, the site is no longer available.</p>
-
-  <h5 class="text-lg mt-6">What users said (translated from Japanese)</h5>
-  <div class="mt-4 space-y-4">
-    <div class="border rounded p-4">
-      <a
-        href="https://x.com/kazuneiwasa/status/1924801224198783367"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-blue-600 hover:underline"
-      >
-        @kazuneiwasa:
-        When you chat with the "Mirai Idobata Kaigi" system, it pulls together participants' comments and lists 93 issues and 96 solutions…
-      </a>
-    </div>
-    <div class="border rounded p-4">
-      <a
-        href="https://x.com/kazuneiwasa/status/1924802106164429304"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-blue-600 hover:underline"
-      >
-        @kazuneiwasa:
-        The AI has already organized the issues, and six key points and a summary were generated in an instant…
-      </a>
-    </div>
-    <div class="border rounded p-4">
-      <a
-        href="https://x.com/nishio/status/1923636525365068238"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-blue-600 hover:underline"
-      >
-        @nishio:
-        The AI moderator of Mirai Idobata Kaigi is excellent. It listened to everyone talking freely and came out with this summary. Far too good.
-      </a>
-    </div>
-  </div>
-
-  <h3 class="text-2xl mt-8">Idobata Policy</h3>
-
-  <h4 class="text-xl mt-6">Team Mirai's manifesto</h4>
-  <p class="mt-4">
-    Team Mirai used Idobata Policy to draft and improve its manifesto for the 2025 House of Councillors election, reflecting citizens' opinions as it made its policies.
-  </p>
-  <div class="mt-4">
-    <a
-      href="https://github.com/team-mirai/policy"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn btn-outline h-9"
-      hreflang="ja"
-    >
-      See the manifesto from that time (Japanese) →
-    </a>
-  </div>
-
-  <h4 class="text-xl mt-8">Refining policy proposals with Team Mirai</h4>
-  <p class="mt-4">
-    Idobata Policy was used to invite proposed changes to the manifesto from the public.
-  </p>
-  <div class="mt-4">
-    <a
-      href="https://github.com/team-mirai/policy/pulls?q=is%3Apr"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn btn-outline h-9"
-      hreflang="ja"
-    >
-      See the proposed changes (Japanese) →
-    </a>
-  </div>
 </section>
