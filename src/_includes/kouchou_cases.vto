@@ -1,0 +1,30 @@
+{{# 広聴AIの活用事例の一覧。データは src/_data/kouchouCases.yml、lang は "ja" か "en" #}}
+{{ set isEn = lang === "en" }}
+<nav class="mt-6 flex flex-wrap gap-2" aria-label="{{ isEn ? "Categories" : "分野" }}">
+  {{ for group of kouchouCases.groups }}
+    <a href="#{{ group.id }}" class="btn btn-sm btn-outline">{{ group[lang] }}（{{ group.cases.length }}）</a>
+  {{ /for }}
+</nav>
+{{ for group of kouchouCases.groups }}
+  <section aria-labelledby="{{ group.id }}">
+    <h2 id="{{ group.id }}" class="text-2xl font-bold mt-12 scroll-mt-20">{{ group[lang] }}</h2>
+    {{ if group["note_" + lang] }}<p class="mt-4">{{ group["note_" + lang] }}</p>{{ /if }}
+    {{ for item of group.cases }}
+      <article class="mt-6 border-t border-base-300 pt-4">
+        <h3 class="text-xl">{{ item[lang].name }}</h3>
+        <p class="text-sm opacity-70 mt-1">{{ item[lang].when }}</p>
+        <p class="mt-2">{{ item[lang].text }}</p>
+        <ul class="mt-2 flex flex-wrap gap-x-6 gap-y-1">
+          {{ for link of item.links }}
+            {{ set href = isEn && link.en_url ? link.en_url : link.url }}
+            {{ if href.startsWith("/") }}
+              <li><a class="link" href="{{ href }}">{{ link[lang] }}</a></li>
+            {{ else }}
+              <li><a class="link" href="{{ href }}" target="_blank" rel="noopener noreferrer"{{ if isEn }} hreflang="ja"{{ /if }}>{{ link[lang] }}{{ if isEn }} (Japanese){{ /if }}</a></li>
+            {{ /if }}
+          {{ /for }}
+        </ul>
+      </article>
+    {{ /for }}
+  </section>
+{{ /for }}

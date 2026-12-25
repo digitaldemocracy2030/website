@@ -1,39 +1,22 @@
 ---
 layout: page.vto
 title: 広聴AIの活用事例
-description: 広聴AIの活用事例紹介
+description: 自治体・選挙・企業・市民活動・報道・研究での、広聴AIの活用事例を出典つきで紹介します
 ---
 <p class="text-sm mb-4"><a class="link" href="/en/kouchou-ai/case.html" hreflang="en" lang="en">English</a></p>
 
+<p>
+  広聴AIがどこで、どんな問いに使われたかを、公開されている資料をもとに紹介します。件数の「コメント」は集まった回答、「意見」は広聴AIがそこから抽出したものです。
+</p>
+<p class="mt-4 text-sm">
+  最終確認日: {{ kouchouCases.checked }}。掲載は、特定の政党・候補者・団体への支持を示すものではありません。
+</p>
 
-<section class="mx-auto max-w-xl mt-10">
-  <h3 class="text-2xl mt-8">選挙報道</h3>
+{{ include "kouchou_cases.vto" { lang: "ja" } }}
+
+<section>
+  <h2 class="text-2xl font-bold mt-12">事例を教えてください</h2>
   <p class="mt-4">
-    衆議院選挙に関するX上の意見を分析・可視化し、報道の透明性を高める試みに活用されました。
+    ここにない事例や、内容の誤りに気づいたら、<a class="link" href="https://github.com/digitaldemocracy2030/website/issues" target="_blank" rel="noopener noreferrer">GitHub の Issue</a> か <a class="link" href="{{ slack_join_link }}" target="_blank" rel="noopener noreferrer">Slack</a> でお知らせください。広聴AI以外のツールを含む国内外の事例は、書籍<a class="link" href="https://broadlisteningbook.com/ja/" target="_blank" rel="noopener noreferrer">『選挙を変えたブロードリスニング』</a>で紹介しています。
   </p>
-  <h3 class="text-2xl mt-8">東京都の長期戦略「2050東京戦略（案）」の策定</h3>
-  <p class="mt-4">
-    東京都の長期戦略「2050東京戦略（案）」の策定において、市民の声を集める取り組みで活用されました。
-  </p>
-  <h3 class="text-2xl mt-8">宇多津町のブロードリスニング</h3>
-  <p class="mt-4">
-    「第2次宇多津町総合計画」の策定のための町民アンケート（自由記述396件）をAIで分析・整理する先進的なトライアルで活用されました。従来は多くの時間を要していた意見のとりまとめ作業をAIが10分程度で処理し、町民の声をより政策に反映しやすくしました。
-  </p>
-  <div class="mt-4">
-    <a
-      href="https://www.town.utazu.lg.jp/page/4114.html"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn btn-outline h-9"
-    >
-      宇多津町での取り組み →
-    </a>
-  </div>
-  <h3 class="text-2xl mt-8">韓国の政治YouTubeの分析（韓国日報）</h3>
-  <p class="mt-4">
-    韓国日報（한국일보）の取材で、韓国の政治YouTube 6チャンネルのライブチャット3,000件を広聴AIで分析しました。大きな話題はどれも両方の陣営のチャンネルに共通していました。結果は2026年10月22日の記事2本で紹介されました。
-  </p>
-  <div class="mt-4">
-    <a href="./hankookilbo-2026/" class="btn btn-outline h-9">分析結果を見る →</a>
-  </div>
 </section>
