@@ -1,0 +1,107 @@
+# いどばたの活用事例。/idobata/case（日本語）と /en/idobata/case（英語）の両方がこのファイルから表示される。
+# 載せる条件: いどばた（ビジョン・政策、またはそれを改良したもの）を使ったことを公開ページで確かめられること。
+# 発表だけで運用に至っていないものは載せない。終わった運用は過去形で書く。
+checked: "2026-12-25"
+groups:
+  - id: government
+    ja: 行政・政策提言
+    en: Government and policy proposals
+    cases:
+      - ja:
+          name: 北海道北見市 高校の授業での意見収集
+          when: 2026年9月
+          text: 北見北斗高校の2年生6クラスの授業で、「若者に選ばれるための地域づくり」への意見を集めました。グループで話し合った後、一人ひとりが対話型AIと話しながら意見を入力し、AIがまとめた結果を見てもう一度話し合っています。結果は市民会議の参考資料になりました。市の資料にツール名はありませんが、授業での対話にいどばた、事前アンケートの分類に広聴AIを使っています。
+        en:
+          name: Kitami City, Hokkaido – gathering opinions in high school classes
+          when: September 2026
+          text: Six second-year classes at Kitami Hokuto High School gave opinions on making the area a place young people choose. After a group discussion, each student entered opinions while talking with an AI, and the class discussed again after seeing the AI's summary. The results became reference material for a citizens' council. The city's documents do not name the tools; Idobata was used for the dialogue and Kouchou AI to group a preliminary survey.
+        links:
+          - { url: "https://www.city.kitami.lg.jp/common/img/content/content_20261022_102414.pdf", ja: 取り組みの概要（PDF）, en: Overview (PDF) }
+          - { url: "https://www.city.kitami.lg.jp/common/img/content/content_20261022_095834.pdf", ja: 意見聴取の結果（PDF）, en: Results (PDF) }
+      - ja:
+          name: 東京都AI戦略いどばた会議
+          when: 2025年
+          text: 東京都AI戦略会議のメンバーとして安野貴博氏が運営した、会議への提言をまとめるための場です。AIチャットやSNSなどで意見を集めて提言案を作り、AIと対話しながら誰でも修正を提案できるようにしました。2025年5月6日の時点で、47件の提案のうち32件を採用しています。
+        en:
+          name: Tokyo AI Strategy Idobata Kaigi
+          when: "2025"
+          text: Takahiro Anno ran this platform, as a member of Tokyo's AI Strategy Council, to prepare a proposal for the council. Opinions were gathered through AI chat, social media and other channels to draft it, and anyone could suggest changes in dialogue with an AI. As of May 6, 2025, 32 of 47 suggestions had been adopted.
+        links:
+          - { url: "https://2025ai.takahiroanno.com/", ja: 提言のサイト, en: Proposal site }
+  - id: community
+    ja: 議員と住民の対話
+    en: Dialogue between local politicians and residents
+    cases:
+      - ja:
+          name: 和歌山県「Wakayama Talk〜対話で創る和歌山〜」
+          when: 2026年4月〜
+          text: 岩永淳志県議が発案し、いどばたを県民向けに改良して作ったサイトです。農業や教育、防災などの分野を選んでAIと話すと、困りごとが「課題」と「対策案」に整理されます。約1か月の試験運用では533人が利用し、439件の課題と431件の対策案が集まりました。
+        en:
+          name: Wakayama Prefecture – "Wakayama Talk"
+          when: April 2026 –
+          text: Proposed by prefectural assembly member Atsushi Iwanaga, this site is a version of Idobata adapted for residents. Users pick a field such as farming, education or disaster prevention and talk with an AI, which sorts their concerns into "issues" and "solutions". In a trial of about one month, 533 people used it, producing 439 issues and 431 solutions.
+        links:
+          - { url: "https://www.agara.co.jp/article/640272", ja: 紀伊民報の記事, en: Article in Kii Minpo }
+          - { url: "https://hidakashimpo.co.jp/?p=107348", ja: 日高新報の記事, en: Article in Hidaka Shimpo }
+      - ja:
+          name: 東京都中央区「中央区みんなでアップデート会議」
+          when: 2026年〜
+          text: ほづみゆうき区議が、区の課題を区民が議論できる場として、いどばたをもとに個人で作ったサイトです。「認可外保育への利用助成、どこまで行われるべき？」というお題では、18件の投稿から論点と合意点をまとめています。区の公式の取り組みではなく、議論をもとに議員として区に要望していく考えです。
+        en:
+          name: Chuo City, Tokyo – "Chuo City Update Meeting for Everyone"
+          when: 2026 –
+          text: City assembly member Yuki Hozumi built this site on Idobata, as a personal project, for residents to discuss local issues. On the question of how far to subsidize unlicensed childcare, 18 posts were summarized into points of debate and agreement. It is not an official city project; Hozumi plans to use the discussions to make requests to the city.
+        links:
+          - { url: "https://note.com/yukihoz/n/nce0d25fafd68", ja: 本人の紹介記事, en: Article by Hozumi }
+          - { url: "https://idobata.yukihoz.tokyo/top", ja: サイト, en: Site }
+  - id: politics
+    ja: 選挙・政党
+    en: Elections and parties
+    cases:
+      - ja:
+          name: チームみらい 参議院議員選挙のマニフェスト（いどばた政策）
+          when: 2025年5月〜7月
+          text: マニフェストへの変更提案を広く募るために、いどばた政策を使いました。AIと対話すると提案の文章ができ、GitHubに公開されます。約9,700件の提案が寄せられました。
+        en:
+          name: Team Mirai – manifesto for the House of Councillors election (Idobata Policy)
+          when: May – July 2025
+          text: The party used Idobata Policy to invite changes to its manifesto from the public. Talking with an AI turned an idea into a written proposal, published on GitHub. About 9,700 proposals were received.
+        links:
+          - { url: "https://github.com/team-mirai/policy", ja: 当時のマニフェスト, en: The manifesto from that time }
+          - { url: "https://github.com/team-mirai/policy/pulls?q=is%3Apr", ja: 寄せられた変更提案, en: The proposed changes }
+      - ja:
+          name: チームみらい「みらいいどばた会議」（いどばたビジョン）
+          when: 2025年5月〜
+          text: いどばたビジョンを使って市民の意見を集め、AIで論点を整理しました。2026年12月25日の時点で、サイトは閲覧できなくなっています。
+        en:
+          name: Team Mirai – "Mirai Idobata Kaigi" (Idobata Vision)
+          when: May 2025 –
+          text: The party used Idobata Vision to collect citizens' opinions and organize the issues with AI. As of December 25, 2026, the site is no longer available.
+        links:
+          - { url: "https://x.com/kazuneiwasa/status/1924801224198783367", ja: "利用者の投稿（1）", en: "User's post (1)" }
+          - { url: "https://x.com/kazuneiwasa/status/1924802106164429304", ja: "利用者の投稿（2）", en: "User's post (2)" }
+          - { url: "https://x.com/nishio/status/1923636525365068238", ja: "利用者の投稿（3）", en: "User's post (3)" }
+      - ja:
+          name: 東京都議会議員選挙（いでい良輔氏）
+          when: 2025年6月公表
+          text: 中野駅前の再開発についてのアンケートの意見を、広聴AIといどばたビジョンの両方で整理して比べました。いどばたビジョンは、解決策の目線で構造的にまとまり、次の議論を進めやすいと評価しています。
+        en:
+          name: Tokyo Metropolitan Assembly election (Ryosuke Idei)
+          when: Published June 2025
+          text: The candidate organized survey opinions on the redevelopment around Nakano Station with both Kouchou AI and Idobata Vision and compared them. Idei found that Idobata Vision structured the opinions around solutions, which made it easier to move on to the next discussion.
+        links:
+          - { url: "https://ideiryosuke-nakano.com/activities/3707/", ja: 実証実験の報告, en: Report on the experiment }
+  - id: business
+    ja: 企業
+    en: Companies
+    cases:
+      - ja:
+          name: サイボウズ 社内ワークショップ
+          when: 2025年8月
+          text: 約50人の社員が会議室とオンラインから参加し、「社内でのAI利用推進」について5分間、一斉にAIとチャットしました。数分後に6つの重要論点が示され、論点ごとの合意点と対立点を全員で見ています。
+        en:
+          name: Cybozu – internal workshop
+          when: August 2025
+          text: About 50 employees, in a meeting room and online, chatted with an AI for five minutes about promoting AI use in the company. Minutes later, six key issues appeared, and everyone looked at the points of agreement and disagreement on each.
+        links:
+          - { url: "https://cybozushiki.cybozu.co.jp/articles/m006299.html", ja: サイボウズ式の記事, en: Article in Cybozu Shiki }
