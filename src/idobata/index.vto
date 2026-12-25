@@ -46,7 +46,7 @@ description: 民意による政策反映：デジタル上で大規模熟議が�
         <tbody>
           <tr>
             <td>どんなものか見たい</td>
-            <td><a class="link" href="case">活用事例</a></td>
+            <td><a class="link" href="case">活用事例</a>、<a class="link" href="https://cybozushiki.cybozu.co.jp/articles/m006299.html" target="_blank" rel="noopener">サイボウズの社内ワークショップの記事</a></td>
           </tr>
           <tr>
             <td>あるテーマについて意見を集めたい</td>
@@ -59,6 +59,14 @@ description: 民意による政策反映：デジタル上で大規模熟議が�
           <tr>
             <td>会を開きたい、導入を検討している</td>
             <td><a class="link" href="https://github.com/digitaldemocracy2030/idobata/blob/main/docs/hosting-a-session.md" target="_blank" rel="noopener">いどばたビジョンで会を開く（主催者向けの手引き）</a></td>
+          </tr>
+          <tr>
+            <td>意見を書くよう頼まれた</td>
+            <td><a class="link" href="https://github.com/digitaldemocracy2030/idobata/blob/main/docs/hosting-a-session.md#参加者に伝えること" target="_blank" rel="noopener">参加者に伝えること（何が公開され、主催者に何が見えるか）</a></td>
+          </tr>
+          <tr>
+            <td>すでに集まった意見を分析したい</td>
+            <td><a class="link" href="/kouchou-ai/">広聴AI</a></td>
           </tr>
           <tr>
             <td>自分でサーバーを動かしたい</td>
@@ -76,18 +84,17 @@ description: 民意による政策反映：デジタル上で大規模熟議が�
     <h3 class="text-2xl mt-10">アプリケーションと今の状態</h3>
     <p class="mt-4">2026年12月25日に確認した状態です。</p>
     <h4 class="text-xl mt-6">いどばたビジョン</h4>
-    <p class="max-w-xl mt-2">あるテーマについて、参加者が AI と対話しながら意見を出し、集まった意見から論点を整理するアプリケーションです。</p>
-    <p class="max-w-xl mt-2">状態: 安定版の <a class="link" href="https://github.com/digitaldemocracy2030/idobata/releases" target="_blank" rel="noopener">v1.0</a> を公開しています。開発版（main）では、次の版に向けて互換性のない大きな変更を予定しているので、運用には v1.0 を使ってください。</p>
+    <p class="max-w-xl mt-2">あるテーマについて、参加者が AI と対話しながら意見を出し、集まった意見から論点を整理するアプリケーションです。ワークショップ、研修、授業のように全員で一斉に使う場にも、住民や会員から時間をかけて意見を集める場にも使えます。</p>
+    <p class="max-w-xl mt-2">状態: 安定版の <a class="link" href="https://github.com/digitaldemocracy2030/idobata/releases" target="_blank" rel="noopener">v1.0</a> を公開しています。開発版（main）では、次の版に向けて互換性のない大きな変更を進めているので、運用には v1.0 を使ってください。</p>
     <h4 class="text-xl mt-6">idobata-bot</h4>
-    <p class="max-w-xl mt-2">公開した文書を AI と対話しながら読み、意見を投稿できるアプリケーションです。似た意見がすでにあれば対話の中で示すので、賛同したり、疑問や補足を書き足したりできます。</p>
+    <p class="max-w-xl mt-2">公開した文書を AI と対話しながら読み、意見を投稿できるアプリケーションです。似た意見がすでにあれば対話の中で示すので、賛同したり、疑問や補足を書き足したりできます。少数の意見が埋もれないように、投稿された後の意見を AI がまとめることはしません。</p>
     <p class="max-w-xl mt-2">状態: コミュニティのメンバーの kuboon さんが開発している試作版（Proof of concept）で、実用に向けて調整中です。文書への意見募集は、今後 idobata-bot を中心に盛り上げていきます。</p>
+    <p class="max-w-xl mt-2">サーバーを用意しなくても、公開中のサイトで試せます。文書を読むことと AI との対話はログインなしででき、文書の登録と意見の投稿にはログインが要ります。登録した文書はすぐに公開の一覧に載るので、公開できない文書は登録しないでください。</p>
     <p class="max-w-xl mt-6 text-sm">以前から公開している<a class="link" href="https://github.com/digitaldemocracy2030/idobata-policy" target="_blank" rel="noopener">いどばた政策</a>（文書への改善の提案を GitHub の Pull Request にするアプリケーション）は、v1.0 にも含まれています。</p>
   </section>
   <section>
-    <h3 class="text-2xl mt-10">今後の展開</h3>
-    <p class="mt-4">
-      我々は、議論や合意形成を支えるツールを自治体や政党に広く提供し、実際の導入や運用については、実証実験を希望される自治体・政党ごとにご検討いただく形を想定しています。
-    </p>
+    <h3 class="text-2xl mt-10">使える人</h3>
+    <p class="max-w-xl mt-4">いどばたビジョンは、オープンソース（GPL-3.0）のソフトウェアです。自治体、政党、企業、学校、地域コミュニティなどが、自分のサーバーで動かし、必要に応じて改変して使えます。</p>
   </section>
   <div class="flex gap-4 mt-20">
     <a
