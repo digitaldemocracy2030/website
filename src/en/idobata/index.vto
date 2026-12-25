@@ -6,8 +6,8 @@ metas:
   lang: en
 ja_url: /idobata/
 translated: "2026-12-25"
-# 翻訳元: src/idobata/index.vto（commit 20e2683）。日本語版を更新したら、差分を見てこのページも直し、translated と commit を更新する
-ja_source_commit: 20e2683
+# 翻訳元: src/idobata/index.vto（commit 7e9fdf4）。日本語版を更新したら、差分を見てこのページも直し、translated と commit を更新する
+ja_source_commit: 7e9fdf4
 ---
 
 <section class="">
@@ -57,8 +57,8 @@ ja_source_commit: 20e2683
             <td><a class="link" href="https://github.com/digitaldemocracy2030/idobata" target="_blank" rel="noopener" hreflang="ja">Idobata Vision (Japanese)</a></td>
           </tr>
           <tr>
-            <td>Get suggestions for improving a draft document</td>
-            <td><a class="link" href="https://github.com/digitaldemocracy2030/idobata-policy" target="_blank" rel="noopener" hreflang="ja">Idobata Policy (Japanese)</a></td>
+            <td>Get opinions on a draft document</td>
+            <td><a class="link" href="https://idobata-bot.kuboon.workers.dev/" target="_blank" rel="noopener" hreflang="ja">idobata-bot (prototype, Japanese)</a></td>
           </tr>
           <tr>
             <td>Hold a session, or consider adopting it</td>
@@ -70,21 +70,22 @@ ja_source_commit: 20e2683
           </tr>
           <tr>
             <td>Join the development</td>
-            <td><a class="link" href="https://github.com/digitaldemocracy2030/idobata" target="_blank" rel="noopener" hreflang="ja">Idobata Vision repository</a>, <a class="link" href="https://github.com/digitaldemocracy2030/idobata-policy" target="_blank" rel="noopener" hreflang="ja">Idobata Policy repository</a>, <a class="link" href="https://nishio.github.io/idobata-developer-wiki/" target="_blank" rel="noopener" hreflang="ja">developer wiki</a> (all in Japanese)</td>
+            <td><a class="link" href="https://github.com/digitaldemocracy2030/idobata" target="_blank" rel="noopener" hreflang="ja">Idobata Vision repository</a>, <a class="link" href="https://github.com/kuboon/idobata-bot" target="_blank" rel="noopener" hreflang="ja">idobata-bot repository</a>, <a class="link" href="https://nishio.github.io/idobata-developer-wiki/" target="_blank" rel="noopener" hreflang="ja">developer wiki</a> (all in Japanese)</td>
           </tr>
         </tbody>
       </table>
     </div>
   </section>
   <section>
-    <h3 class="text-2xl mt-10">The two applications and their current status</h3>
+    <h3 class="text-2xl mt-10">The applications and their current status</h3>
     <p class="mt-4">Status as of December 25, 2026.</p>
     <h4 class="text-xl mt-6">Idobata Vision</h4>
     <p class="max-w-xl mt-2">An application in which participants share opinions on a topic by talking with an AI, and the issues are then organized from the opinions collected.</p>
     <p class="max-w-xl mt-2">Status: the stable version, <a class="link" href="https://github.com/digitaldemocracy2030/idobata/releases" target="_blank" rel="noopener" hreflang="ja">v1.0</a>, is available. Large incompatible changes are planned in the development version (main) for the next release, so please use v1.0 for actual operation.</p>
-    <h4 class="text-xl mt-6">Idobata Policy</h4>
-    <p class="max-w-xl mt-2">An application for reading a published document while talking with an AI, and submitting suggested improvements as GitHub pull requests.</p>
-    <p class="max-w-xl mt-2">Status: whether to continue development is under consideration. It is also included in v1.0, which receives fixes for serious bugs and vulnerabilities until the next release.</p>
+    <h4 class="text-xl mt-6">idobata-bot</h4>
+    <p class="max-w-xl mt-2">An application for reading a published document while talking with an AI and posting opinions on it. If a similar opinion already exists, the AI shows it during the conversation, so that you can endorse it or add questions and comments.</p>
+    <p class="max-w-xl mt-2">Status: a proof of concept developed by community member kuboon, being refined for practical use. For collecting opinions on documents, we plan to focus our efforts on idobata-bot from here on.</p>
+    <p class="max-w-xl mt-6 text-sm"><a class="link" href="https://github.com/digitaldemocracy2030/idobata-policy" target="_blank" rel="noopener" hreflang="ja">Idobata Policy</a>, an earlier application that turns suggested improvements to a document into GitHub pull requests, is also included in v1.0.</p>
   </section>
   <section>
     <h3 class="text-2xl mt-10">Next steps</h3>
