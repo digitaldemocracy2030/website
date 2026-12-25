@@ -150,6 +150,16 @@ groups:
           text: The party used Kouchou AI to grasp the overall picture of proposals for its manifesto. Seeing voices scattered across sections led to the decision to create a new "welfare" section.
         links:
           - { url: "https://note.com/nishiohirokazu/n/nb35e8d526fd4", ja: 取り組みの振り返り, en: Retrospective }
+      - ja:
+          name: 東京都中央区議会議員 ほづみゆうき氏の試用
+          when: 2025年3月
+          text: 公開されたばかりの広聴AIを自分のPCで動かし、「中央区こども計画」のパブリックコメントに寄せられた194の意見を5つのグループに整理しました。環境構築で苦労した点と、議員から見た期待も書いています。
+        en:
+          name: Trial by Yuki Hozumi, Chuo City Assembly member, Tokyo
+          when: March 2025
+          text: Soon after Kouchou AI was released, Hozumi ran it on their own PC and organized 194 opinions from the public comments on the Chuo City children's plan into five groups. The article also describes the difficulties of setting it up and what an assembly member hopes for from the tool.
+        links:
+          - { url: "https://note.com/yukihoz/n/n06360c9a17fd", ja: 本人の記事, en: Article by Hozumi }
   - id: business
     ja: 企業
     en: Companies
