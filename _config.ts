@@ -1,4 +1,5 @@
 import { dd2030Config } from "./_dd2030config.ts";
+import weeklyReports from "./lume-ext/weekly_reports.ts";
 import pagefind from "lume/plugins/pagefind.ts";
 import lume from "lume/mod.ts";
 
@@ -8,6 +9,7 @@ const site = lume({
 });
 
 site.use(dd2030Config);
+site.use(weeklyReports());
 site.use(pagefind());
 
 // 広聴AIの静的ビューア（kouchou-ai の shell 方式でビルド済み）は、Lume のページとして処理せず
