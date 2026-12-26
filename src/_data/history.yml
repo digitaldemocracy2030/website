@@ -6,15 +6,15 @@
 # 自治体や政党などでの利用は、活用事例（kouchouCases.yml / idobataCases.yml）に書く。
 # date は "YYYY-MM-DD"。日が決まらないものは "YYYY-MM"。en は英語版の年表で使う。
 events:
-  - date: "2026-12-23"
+  - date: "2026-12-25"
     ja:
-      name: いどばた v1.0.0 を公開
-      text: 大勢の意見を集めて議論を支えるツール「いどばた」の、最初の安定版です。いどばたビジョンといどばた政策を含みます。
+      name: いどばた v2.0.0 を公開
+      text: 大勢の意見を集めて議論を支えるツール「いどばた」のうち、いどばたビジョンを大きく作り直しました。ほかの人の意見から対話を始められるようになりました。
     en:
-      name: Idobata v1.0.0 released
-      text: The first stable release of Idobata, a tool that supports large-scale discussion. It includes Idobata Vision and Idobata Policy.
+      name: Idobata v2.0.0 released
+      text: A major rebuild of Idobata Vision, part of Idobata, a tool that supports large-scale discussion. Participants can now start a conversation from someone else's opinion.
     links:
-      - { url: "https://github.com/digitaldemocracy2030/idobata/releases/tag/v1.0.0", ja: リリースノート, en: Release notes }
+      - { url: "https://github.com/digitaldemocracy2030/idobata/releases/tag/v2.0.0", ja: リリースノート, en: Release notes }
   - date: "2026-08-02"
     ja:
       name: デジタル民主主義サミット2026 を開催
