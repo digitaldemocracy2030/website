@@ -1,24 +1,44 @@
 ---
 title: プロジェクトの歴史
-description: デジタル民主主義2030プロジェクトの歴史と週ごとの活動記録（2025年3月〜2026年4月）
+description: デジタル民主主義2030の立ち上げから今までの主な出来事と、2025年3月〜2026年4月の週ごとの活動記録
 ---
-<p><strong>このページの更新は、第50週（2026年4月15日）で終了しました。</strong>2025年3月からの活動の記録として、そのまま残しています。</p>
-<p>その後の動きは、次の場所で見られます。</p>
-<ul>
-  <li><a href="/topics/">お知らせ</a></li>
-  <li><a href="https://github.com/digitaldemocracy2030" target="_blank" rel="noopener noreferrer">GitHub</a>（各プロジェクトの開発の状況）</li>
-  <li><a href="https://github.com/digitaldemocracy2030/slack-logs" target="_blank" rel="noopener noreferrer">slack-logs</a>（Slack の公開チャンネルのログ）</li>
-</ul>
-<p>以下のリンク先はほぼ全て、 <a href="https://github.com/nishio/oss_weekly_reporter" target="_blank" rel="noopener noreferrer">oss_weekly_reporter</a> によって自動生成された週次レポートです。</p>
+<p>デジタル民主主義2030の主な出来事を、新しい順に紹介します。</p>
+<p class="text-sm">
+  自治体や選挙などで使われた例は、<a href="/kouchou-ai/case">広聴AIの活用事例</a>と<a href="/idobata/case">いどばたの活用事例</a>にあります。
+  日々の開発の状況は <a href="https://github.com/digitaldemocracy2030" target="_blank" rel="noopener noreferrer">GitHub</a> で見られます。
+</p>
 
-{{ for week of weeks }}
-  <h2>第{{ week.week }}週の活動</h2>
-  <p>~ {{ week.date.toLocaleDateString("ja-JP") }}</p>
-  <div class="flex gap-2">
-  {{ for entry of week.entries }}
-    <a href="{{ entry.url |> url }}" class="">
-      {{ entry.subject }}
-    </a>
+{{ include "timeline.vto" { lang: "ja", events: history.events } }}
+
+<section aria-labelledby="weekly">
+  <h2 id="weekly" class="text-2xl font-bold mt-16 scroll-mt-20">週ごとの活動記録（2025年3月〜2026年4月）</h2>
+  <p>
+    Slack と GitHub での活動を、週ごとにまとめた当時の記録です。ほぼすべて、<a href="https://github.com/nishio/oss_weekly_reporter" target="_blank" rel="noopener noreferrer">oss_weekly_reporter</a> で AI が自動で要約したものです。第50週（2026年4月15日）で掲載を終えました。月ごとの一行は、その月の記録をもとに書きました。
+  </p>
+  {{ for month of months }}
+    <details class="border-t border-base-300 py-3">
+      <summary class="cursor-pointer">
+        <span class="font-bold">{{ month.label }}</span>
+        {{ if month.summary }}<span class="block pl-4 text-sm">{{ month.summary }}</span>{{ /if }}
+      </summary>
+      {{ for week of month.weeks }}
+        <h3 class="text-base mt-4 mb-1">第{{ week.week }}週（〜{{ week.date.getMonth() + 1 }}月{{ week.date.getDate() }}日）</h3>
+        <div class="flex flex-wrap gap-x-4 gap-y-1">
+          {{ for entry of week.entries }}
+            <a href="{{ entry.url |> url }}">{{ entry.subject }}</a>
+          {{ /for }}
+        </div>
+      {{ /for }}
+    </details>
   {{ /for }}
-  </div>
-{{ /for }}
+  <p class="mt-4 text-sm">
+    その後の記録は、<a href="https://github.com/nishio/oss_weekly_reporter/tree/data/data" target="_blank" rel="noopener noreferrer">2026年10月21日までの自動要約</a>と <a href="https://github.com/digitaldemocracy2030/slack-logs" target="_blank" rel="noopener noreferrer">slack-logs</a>（Slack の公開チャンネルのログ）にあります。
+  </p>
+</section>
+
+<section>
+  <h2 class="text-2xl font-bold mt-16">抜けている出来事を教えてください</h2>
+  <p>
+    ここにない節目や、内容の誤りに気づいたら、出典の URL を添えて <a href="https://github.com/digitaldemocracy2030/website/issues" target="_blank" rel="noopener noreferrer">GitHub の Issue</a> でお知らせください。
+  </p>
+</section>
