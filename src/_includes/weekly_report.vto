@@ -1,0 +1,15 @@
+---
+layout: layout.vto
+---
+<section class="max-w-xl mx-auto">
+  <h1 class="text-3xl font-bold mb-6">{{ title }}</h1>
+  <aside class="alert mb-6 text-sm">
+    <span>
+      これは当時の活動の記録です。ほぼすべて AI が自動で要約したもので、誤りを含むことや、今の状況と異なることがあります。
+      今までの主な出来事は<a class="link" href="{{ '/history/' |> url }}">プロジェクトの歴史</a>をご覧ください。
+    </span>
+  </aside>
+  <div class="content {{ content_classes |> join(" ") }}">
+    {{ content }}
+  </div>
+</section>
