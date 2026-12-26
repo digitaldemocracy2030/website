@@ -13,11 +13,14 @@ description: デジタル民主主義2030の立ち上げから今までの主な
 <section aria-labelledby="weekly">
   <h2 id="weekly" class="text-2xl font-bold mt-16 scroll-mt-20">週ごとの活動記録（2025年3月〜2026年4月）</h2>
   <p>
-    Slack と GitHub での活動を、週ごとにまとめた当時の記録です。ほぼすべて、<a href="https://github.com/nishio/oss_weekly_reporter" target="_blank" rel="noopener noreferrer">oss_weekly_reporter</a> で AI が自動で要約したものです。第50週（2026年4月15日）で掲載を終えました。
+    Slack と GitHub での活動を、週ごとにまとめた当時の記録です。ほぼすべて、<a href="https://github.com/nishio/oss_weekly_reporter" target="_blank" rel="noopener noreferrer">oss_weekly_reporter</a> で AI が自動で要約したものです。第50週（2026年4月15日）で掲載を終えました。月ごとの一行は、その月の記録をもとに書きました。
   </p>
   {{ for month of months }}
     <details class="border-t border-base-300 py-3">
-      <summary class="cursor-pointer font-bold">{{ month.label }}</summary>
+      <summary class="cursor-pointer">
+        <span class="font-bold">{{ month.label }}</span>
+        {{ if month.summary }}<span class="block pl-4 text-sm">{{ month.summary }}</span>{{ /if }}
+      </summary>
       {{ for week of month.weeks }}
         <h3 class="text-base mt-4 mb-1">第{{ week.week }}週（〜{{ week.date.getMonth() + 1 }}月{{ week.date.getDate() }}日）</h3>
         <div class="flex flex-wrap gap-x-4 gap-y-1">

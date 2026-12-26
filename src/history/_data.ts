@@ -45,14 +45,35 @@ function buildWeeks() {
 }
 const weeks = buildWeeks();
 
-type MonthEntry = { label: string; weeks: WeekEntry[] };
+// 月ごとの一行要約。その月の週次レポートをもとに書いた
+const monthSummaries: Record<string, string> = {
+  "2026年4月":
+    "なりすまし詐欺広告について意見を聞く「AIディープサーベイ」を開始",
+  "2026年3月":
+    "「ストップ詐欺広告」を会見で発表。ブロードリスニングの書籍は校正へ",
+  "2026年2月": "詐欺広告対策の会見と、大規模な市民熟議に向けた準備",
+  "2026年1月": "オンライン詐欺広告をテーマに、市民熟議のワークショップを開催",
+  "2025年12月": "書籍の執筆が進む。Polimoneyは選挙の収支報告書のページを準備",
+  "2025年11月": "Code for Japan Summitに向けた準備と、新しいツールの試作",
+  "2025年10月": "ブロードリスニングの書籍づくりが始まる",
+  "2025年9月": "自治体の庁内ネットワーク（LGWAN）で広聴AIを使う方法を議論",
+  "2025年8月": "いどばたに海外のNPOから、Polimoneyに議員から関心が寄せられる",
+  "2025年7月": "7月18日にミートアップを開催。いどばたの画面づくりが進む",
+  "2025年6月":
+    "自治体での広聴AIの導入計画が進み、Slackの参加者は1,000人を超える",
+  "2025年5月": "新しいボード体制が始動。大量のパブリックコメントの分析に挑戦",
+  "2025年4月": "4月12日にミートアップを開催。Polimoneyを公開",
+  "2025年3月": "Slackに多くの人が集まり、広聴AIといどばたの開発が始まる",
+};
+
+type MonthEntry = { label: string; summary?: string; weeks: WeekEntry[] };
 
 // 週の最終日が属する月でまとめる（weeks と同じく新しい順）
 export const months = weeks.reduce((months, week) => {
   const label = `${week.date.getFullYear()}年${week.date.getMonth() + 1}月`;
   const last = months.at(-1);
   if (last?.label === label) last.weeks.push(week);
-  else months.push({ label, weeks: [week] });
+  else months.push({ label, summary: monthSummaries[label], weeks: [week] });
   return months;
 }, [] as MonthEntry[]);
 
