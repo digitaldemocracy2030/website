@@ -1,11 +1,11 @@
-{{# 広聴AIの活用事例の一覧。データは src/_data/kouchouCases.yml、lang は "ja" か "en" #}}
+{{# 活用事例の一覧。cases に src/_data/ のデータ（kouchouCases / idobataCases）、lang に "ja" か "en" を渡す #}}
 {{ set isEn = lang === "en" }}
 <nav class="mt-6 flex flex-wrap gap-2" aria-label="{{ isEn ? "Categories" : "分野" }}">
-  {{ for group of kouchouCases.groups }}
-    <a href="#{{ group.id }}" class="btn btn-sm btn-outline">{{ group[lang] }}（{{ group.cases.length }}）</a>
+  {{ for group of cases.groups }}
+    <a href="#{{ group.id }}" class="btn btn-sm btn-outline">{{ group[lang] }}{{ isEn ? ` (${group.cases.length})` : `（${group.cases.length}）` }}</a>
   {{ /for }}
 </nav>
-{{ for group of kouchouCases.groups }}
+{{ for group of cases.groups }}
   <section aria-labelledby="{{ group.id }}">
     <h2 id="{{ group.id }}" class="text-2xl font-bold mt-12 scroll-mt-20">{{ group[lang] }}</h2>
     {{ if group["note_" + lang] }}<p class="mt-4">{{ group["note_" + lang] }}</p>{{ /if }}
