@@ -50,7 +50,7 @@ export function dd2030Config(site: Lume.Site) {
       {
         name: "お知らせ",
         short_name: "お知らせ",
-        url: "/news/",
+        url: "/topics/",
       },
     ],
   }));
