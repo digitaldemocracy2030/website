@@ -1,0 +1,101 @@
+# 「プロジェクトの歴史」（/history/）の年表。節目があったときに、events の先頭へ 1 件足す（新しい順）。
+# 載せる条件:
+#   - DD2030 として行ったこと（体制の変更、製品の公開とメジャーリリース、主催イベント、書籍など）
+#   - 公開ページで確かめられること。Slack の投稿だけが根拠のものは載せない
+#   - すでに起きたこと。予定や検討中のことは載せない
+# 自治体や政党などでの利用は、活用事例（kouchouCases.yml / idobataCases.yml）に書く。
+# date は "YYYY-MM-DD"。日が決まらないものは "YYYY-MM"。en は英語版の年表で使う。
+events:
+  - date: "2026-12-25"
+    ja:
+      name: いどばた v2.0.0 を公開
+      text: 大勢の意見を集めて議論を支えるツール「いどばた」のうち、いどばたビジョンを大きく作り直しました。ほかの人の意見から対話を始められるようになりました。
+    en:
+      name: Idobata v2.0.0 released
+      text: A major rebuild of Idobata Vision, part of Idobata, a tool that supports large-scale discussion. Participants can now start a conversation from someone else's opinion.
+    links:
+      - { url: "https://github.com/digitaldemocracy2030/idobata/releases/tag/v2.0.0", ja: リリースノート, en: Release notes }
+  - date: "2026-08-02"
+    ja:
+      name: デジタル民主主義サミット2026 を開催
+      text: 慶應義塾大学 KGRI PRANCE と共同で主催し、慶應義塾大学三田キャンパスとオンラインで開きました。
+    en:
+      name: Digital Democracy Summit 2026
+      text: Co-hosted with Keio University's KGRI PRANCE, at Keio's Mita Campus and online.
+    links:
+      - { url: "https://summit.dd2030.org/", ja: サミットの公式サイト, en: Summit website }
+  - date: "2026-03-19"
+    ja:
+      name: 「ストップ詐欺広告」のベータ版を公開
+      text: オンラインの詐欺広告を市民が通報し、どこにどれだけ出回っているかを見えるようにするシステムです。
+    en:
+      name: Beta version of "Stop Fraud Ads" released
+      text: A system where citizens report fraudulent online ads, making it visible where and how widely they circulate.
+    links:
+      - { url: "https://prtimes.jp/main/html/rd/p/000000001.000178637.html", ja: プレスリリース, en: Press release }
+      - { url: "https://antifraud.dd2030.org/", ja: ストップ詐欺広告, en: Stop Fraud Ads }
+  - date: "2025-12-28"
+    ja:
+      name: 広聴AI v4.0.0 を公開
+      text: 使えるAIの選択肢を広げ、管理画面を大きく改善しました。
+    en:
+      name: Kouchou AI v4.0.0 released
+      text: Added more choices of AI and substantially improved the admin screen.
+    links:
+      - { url: "/topics/kouchou-ai-v4.html", ja: お知らせ, en: Announcement }
+  - date: "2025-05-30"
+    ja:
+      name: 広聴AI v3.0.0 を公開
+      text: 手元のパソコンなどで動かすAI（ローカルLLM）に対応し、APIの費用をかけずに使えるようになりました。
+    en:
+      name: Kouchou AI v3.0.0 released
+      text: Added support for locally run AI models (local LLMs), so it can be used without API fees.
+    links:
+      - { url: "/topics/kouchou-ai-v3.html", ja: お知らせ, en: Announcement }
+  - date: "2025-05-07"
+    ja:
+      name: 新しいボード体制を発表
+      text: 多様な分野の専門家によるボードを整えました。立ち上げを率いた安野貴博氏は、参議院選挙への出馬に伴い、政治的中立性を保つためにボードメンバーを退任しました。
+    en:
+      name: New board announced
+      text: A board of experts from various fields was formed. Takahiro Anno, who had led the launch, stepped down from the board to preserve political neutrality as he ran in the House of Councillors election.
+    links:
+      - { url: "https://note.com/dd2030/n/n27f77452ef49", ja: 新ボード体制のお知らせ, en: Announcement }
+      - { url: "/about/", ja: 今のボードメンバー, en: Current board members }
+  - date: "2025-04-29"
+    ja:
+      name: 広聴AI v2.0.0 を公開
+      text: 広聴AIの安定版として、使いやすさや表示を改善しました。
+    en:
+      name: Kouchou AI v2.0.0 released
+      text: A stable release of Kouchou AI with improved usability and display.
+    links:
+      - { url: "/topics/kouchou-ai-v2.html", ja: お知らせ, en: Announcement }
+  - date: "2025-04-19"
+    ja:
+      name: Polimoney を発表
+      text: 政治とお金の流れを見えるようにするダッシュボードです。
+    en:
+      name: Polimoney announced
+      text: A dashboard that makes the flow of money in politics visible.
+    links:
+      - { url: "https://youtu.be/NNVludelSeo", ja: 発表動画, en: Announcement video }
+      - { url: "/polimoney/", ja: Polimoney, en: Polimoney, en_url: "/en/polimoney/" }
+  - date: "2025-03-16"
+    ja:
+      name: 広聴AIといどばたのリポジトリを公開
+      text: 3月13日に開設したSlackに参加者が集まり、オープンソースでの開発が始まりました。
+    en:
+      name: Kouchou AI and Idobata repositories made public
+      text: People gathered in the Slack workspace opened on March 13, and open-source development began.
+    links:
+      - { url: "/history/week1_20250319/digest", ja: 第1週の要約, en: Summary of week 1 }
+  - date: "2025-01-16"
+    ja:
+      name: 「デジタル民主主義2030」の立ち上げを発表
+      text: 安野貴博氏が会見を開き、プロジェクトの開始と、実証実験に協力する自治体・政党などの募集を発表しました。
+    en:
+      name: Digital Democracy 2030 announced
+      text: At a press conference, Takahiro Anno announced the start of the project and invited local governments, political parties and others to join its trials.
+    links:
+      - { url: "https://note.com/annotakahiro24/n/nfd4a855cd1a8", ja: 会見の書き起こし, en: Transcript of the press conference }
