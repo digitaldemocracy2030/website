@@ -1,7 +1,7 @@
 export const layout = "page.vto";
 export const content_classes = ["prose"];
 
-const projects = {
+export const projects = {
   digest: "要約",
   idobata: "いどばた",
   "kouchou-ai": "広聴AI",
@@ -46,7 +46,7 @@ function buildWeeks() {
 export const weeks = buildWeeks();
 
 // "week1_20250319" -> { number: 1, date: Date }
-function parseWeek(week: string) {
+export function parseWeek(week: string) {
   const match = week.match(/^week(\d+)_(\d{4})(\d{2})(\d{2})$/);
   if (!match) throw new Error(`Invalid week format: ${week}`);
   const [, numberStr, yearStr, monthStr, dayStr] = match;
